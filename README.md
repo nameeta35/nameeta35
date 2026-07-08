@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Nameeta 👋
 
-<!--
-**nameeta35/nameeta35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Backend Engineer with 7+ years of experience building distributed systems, cloud-native applications, and reliable backend services.
 
-Here are some ideas to get you started:
+## Areas of Focus
+- Distributed Systems
+- Payments Engineering
+- Java / Kotlin
+- AWS
+- Kubernetes
+- Microservices Architecture
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+🚀 Production Engineering Diaries  
+Lessons from production incidents.
+
+💳 Payment Platform  
+Building a production-style payment service using Java, Spring Boot, while experimenting with AI integrations to enhance backend capabilities.
+
+🤖 AI Travel Planner  
+Exploring LLM integrations, MCP, and AI-powered application architectures.
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/nameeta-limje/
