@@ -1,25 +1,14 @@
-# Hi, I'm Nameeta 👋
+# Backend Engineer | Distributed Systems 
 
-Senior Backend Engineer with 7+ years of experience building distributed systems, cloud-native applications, and reliable backend services.
+Backend Engineer with 8+ years of experience building scalable backend services, distributed systems, and cloud-native applications.
 
-## Areas of Focus
-- Distributed Systems
-- Payments Engineering
-- Java / Kotlin
-- AWS
-- Kubernetes
-- Microservices Architecture
+I use this space to document engineering concepts by relating them to a practical real world scenario/application, as well as some of the lessons I learned through building and maintaining distributed systems in production over the years. Deepening my understanding of object-oriented programming through practical designs and Java implementations, while developing stronger problem-solving skills by exploring coding patterns and their variations.
 
-## Featured Projects
+## Featured Repositories
 
-🚀 Production Engineering Diaries  
-Lessons from production incidents.
-
-💳 Payment Platform  
-Building a production-style payment service using Java, Spring Boot, while experimenting with AI integrations to enhance backend capabilities.
-
-🤖 AI Travel Planner  
-Exploring LLM integrations, MCP, and AI-powered application architectures.
+- **production-engineering-dairies:** HTTP, networking, distributed systems, Kubernetes, JVM internals, and production debugging.
+- **low-level-designs:** Object-oriented design, SOLID principles and Java implementations.
+- **dsa-coding-patterns-and-variants:** Coding patterns, problem variations and problem-solving techniques.
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/nameeta-limje/
