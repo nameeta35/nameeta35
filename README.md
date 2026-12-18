@@ -7,9 +7,9 @@ I use this space to build personal projects, document engineering concepts by re
 ## Featured Repositories
 
 - **[ai-study-coach](https://github.com/nameeta35/ai-study-coach):** An AI-powered personalized learning application for software engineers. Built using FastAPI, PostgreSQL, and React, with a focus on API design, idempotency, data persistence, and reliable system architecture.
-- **production-engineering-dairies:** HTTP, networking, distributed systems, Kubernetes, JVM internals, and production debugging.
-- **low-level-designs:** Object-oriented design, SOLID principles, and Java implementations.
-- **dsa-coding-patterns-and-variants:** Coding patterns, problem variations, and problem-solving techniques.
+- **[production-engineering-dairies](https://github.com/nameeta35/production-engineering-diaries):** HTTP, networking, distributed systems, Kubernetes, JVM internals, and production debugging.
+- **[low-level-designs](https://github.com/nameeta35/low-level-designs):** Object-oriented design, SOLID principles, and Java implementations.
+- **[dsa-coding-patterns-and-variants](https://github.com/nameeta35/dsa-coding-patterns-and-variants):** Coding patterns, problem variations, and problem-solving techniques.
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/nameeta-limje/
